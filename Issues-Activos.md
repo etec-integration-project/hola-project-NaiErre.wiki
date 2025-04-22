@@ -1,5 +1,14 @@
 # Issues Activos - Servicio MercadoPago
 
+## #7: Documentación automática
+**Creado:** 2025-04-22T16:30:13+00:00
+
+**Labels:** documentation
+
+Sin descripción
+
+---
+
 ## #1: Feedback
 **Creado:** 2025-03-17T12:32:04+00:00
 
